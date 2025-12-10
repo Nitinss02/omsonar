@@ -1,0 +1,117 @@
+
+.contact-page {
+  position: relative;
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+    Arial, sans-serif;
+  padding: 60px 120px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Back arrow top-left */
+.back-arrow {
+  position: absolute;
+  top: 60px;
+  left: 120px;
+  border: none;
+  background: none;
+  font-size: 38px;
+  cursor: pointer;
+}
+
+/* Center-ish form container */
+.contact-wrapper {
+  margin: 40px auto 0;
+  max-width: 420px;
+  width: 100%;
+}
+
+.contact-title {
+  font-size: 35px;
+  margin-bottom: 24px;
+}
+
+/* Labels + inputs */
+.contact-form label {
+  font-size: 18px;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-row {
+  display: flex;
+  gap: 14px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 9px 10px;
+  background: #f3f3f5;
+  border: none;
+  font-size: 18px;
+  resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none; /* or none if you want */
+}
+
+/* Submit button */
+.submit-wrapper {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.submit-btn {
+  padding: 8px 40px;
+  border-radius: 999px;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+/* Bottom bar */
+.contact-footer {
+  margin-top: auto;
+  background: #000;
+  color: #fff;
+  font-size: 9px;
+  padding: 10px 120px;
+  text-align: right;
+}
+
+/* small screens */
+@media (max-width: 768px) {
+  .contact-page {
+    padding: 40px 24px 0;
+  }
+
+  .back-arrow {
+    left: 24px;
+    top: 40px;
+  }
+
+  .contact-footer {
+    padding: 10px 24px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}
