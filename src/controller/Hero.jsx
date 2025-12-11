@@ -1,16 +1,15 @@
-// src/sections/Hero/Hero.jsx
 import "./Hero.css";
 
 const Hero = ({ setShowContact }) => {
     const handleScrollToContact = () => {
-        setShowContact(true);
-        setTimeout(() => {
+        setShowContact(true); // ✅ First show contact
 
+        setTimeout(() => {
             const el = document.getElementById("contact-section");
             if (el) {
                 el.scrollIntoView({ behavior: "smooth" });
             }
-        }, 100);
+        }, 100); // ✅ thoda delay render sathi
     };
 
     return (
@@ -32,7 +31,7 @@ const Hero = ({ setShowContact }) => {
                 </button>
             </div>
 
-            <div className="hero__arrow"><span></span></div>
+            <div className="hero__arrow"></div>
         </section>
     );
 };

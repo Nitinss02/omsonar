@@ -1,7 +1,6 @@
 import { useState } from "react";
-import Hero from "./controller/hero";
 import Contact from "./controller/Contact.jsx";
-
+import Hero from "./controller/Hero.jsx";
 
 function App() {
   const [showContact, setShowContact] = useState(false);
